@@ -1,0 +1,165 @@
+:root {
+  --primary: #1877f2; /* Màu xanh Facebook */
+  --bg-gray: #f0f2f5;
+  --text-main: #1c1e21;
+  --text-muted: #65676b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: var(--bg-gray);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header & Avatar tròn kiểu Facebook */
+header {
+  background: white;
+  padding: 40px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.avatar-container {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%; /* Làm khung tròn */
+  overflow: hidden;
+  border: 4px solid var(--primary);
+}
+
+.avatar-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.text-info h1 {
+  font-size: 2rem;
+}
+.role {
+  color: var(--primary);
+  font-weight: 600;
+}
+.location {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Contact */
+.contact-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.contact-link {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 500;
+}
+.contact-link i {
+  color: var(--primary);
+  width: 20px;
+}
+
+/* Content Cards */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.hobbies-grid {
+  display: flex;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.hobby-item {
+  background: #e4e6eb;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* Project Grid */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+.project-card h3 {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.git-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: #24292e;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 0;
+  color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .profile-info {
+    flex-direction: column;
+  }
+}
